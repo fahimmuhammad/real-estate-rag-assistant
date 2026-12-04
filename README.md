@@ -20,7 +20,7 @@ Financial Protection Bureau (CFPB), including the 59,000-character *Your Home Lo
   the app marks which sources were cited. If nothing relevant is retrieved, the LLM is not called
   and the app says it could not find the answer, instead of letting the model guess.
 - **Works without a key:** you still get the most relevant passages with links.
-- **Any OpenAI-compatible LLM:** Groq (free `llama-3.3-70b-versatile`, default), OpenAI or local Ollama.
+- **Any OpenAI-compatible LLM:** Groq (free `openai/gpt-oss-120b`, default), OpenAI or local Ollama.
 
 ## Retrieval evaluation
 

@@ -11,7 +11,7 @@ CORPUS_DIR = ROOT / "data" / "corpus"
 SOURCES_FILE = ROOT / "data" / "sources.txt"
 
 PROVIDERS = {
-    "Groq": {"base_url": "https://api.groq.com/openai/v1", "model": "llama-3.3-70b-versatile", "env": "GROQ_API_KEY"},
+    "Groq": {"base_url": "https://api.groq.com/openai/v1", "model": "openai/gpt-oss-120b", "env": "GROQ_API_KEY"},
     "OpenAI": {"base_url": "https://api.openai.com/v1", "model": "gpt-4o-mini", "env": "OPENAI_API_KEY"},
     "Ollama (local)": {"base_url": "http://localhost:11434/v1", "model": "llama3.1", "env": "OLLAMA_API_KEY"},
 }
