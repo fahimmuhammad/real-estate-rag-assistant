@@ -20,7 +20,7 @@ Financial Protection Bureau (CFPB), including the 59,000-character *Your Home Lo
   the app marks which sources were cited. If nothing relevant is retrieved, the LLM is not called
   and the app says it could not find the answer, instead of letting the model guess.
 - **Works without a key:** you still get the most relevant passages with links.
-- **Any OpenAI-compatible LLM:** Groq (free `openai/gpt-oss-120b`, default), OpenAI or local Ollama.
+- **Any OpenAI-compatible LLM:** Groq (`openai/gpt-oss-120b` on the free tier, default), OpenAI or local Ollama.
 
 ## Retrieval evaluation
 
@@ -44,6 +44,18 @@ To be transparent about the process: the first version compared only dense and d
 chosen setting scored hit@4 = 69% on the test questions. Hybrid search was then added as a
 candidate and selected on the *tuning* questions, but the test questions had been seen once
 before, and 16 questions is a small sample. Treat the numbers as indicative.
+
+## Answer test (with an LLM)
+
+`scripts/eval_answers.py` (run by the manual *LLM answer evaluation* workflow, which uses the
+`GROQ_API_KEY` repository secret) asks all 32 questions end to end with `openai/gpt-oss-120b` on Groq:
+
+- 32 of 32 answers cite at least one numbered source
+- 0 of 32 replied "couldn't find that"
+- for 30 of 32 the retrieved chunks contained the exact answer passage
+
+Every answer and its citations: `reports/answer_eval.json`. This checks citations and evidence,
+not a human grading of each answer.
 
 ## How it works
 
