@@ -1,0 +1,325 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "questions": 32,
+  "answers_with_citations": 32,
+  "answers_not_found": 0,
+  "evidence_retrieved": 30,
+  "cases": [
+    {
+      "question": "When does PMI get cancelled automatically?",
+      "answer": "PMI is terminated automatically in two situations, as long as you are current on your mortgage payments.  \n\n1. **When the loan balance falls to 78 % of the home’s original value.** Your servicer must end PMI on the date the principal balance is scheduled to reach that level, provided you are not delinquent [1].  \n\n2. **When you reach the midpoint of the loan’s amortization schedule.** For a 30‑year loan this is after 15 years; the lender must cancel PMI the month after that point even if the balance has not yet hit 78 % [2][4].  \n\nIn both cases, cancellation will be delayed until any missed payments are brought current.",
+      "cited_sources": [
+        1,
+        2,
+        4
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "At what loan balance can I ask my servicer to drop PMI?",
+      "answer": "You can ask your servicer to cancel PMI once the mortgage’s principal balance has fallen to **80 % of the home’s original value** (the purchase price or the lower of that and the original appraisal). You may also request cancellation earlier if extra payments bring the balance down to that level [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "How many days before closing must the lender give me the Closing Disclosure?",
+      "answer": "Lenders must give you the Closing Disclosure **three business days before** your scheduled closing [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "How long do I have to cancel a refinance loan?",
+      "answer": "You have three days (three business days) after receiving the lender’s notice of your right to rescind to cancel a refinance loan [1] [2].",
+      "cited_sources": [
+        1,
+        2
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What is the difference between judicial and non-judicial foreclosure?",
+      "answer": "Judicial foreclosure requires the lender to file a lawsuit and go through the court system, allowing the borrower to raise defenses in that proceeding. Non‑judicial foreclosure does not involve a court action; it is carried out by the lender through a series of steps—including required written notices and a “power of sale” clause in the mortgage or deed of trust—under state law [1][2].",
+      "cited_sources": [
+        1,
+        2
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What options do I have if I can't afford my mortgage payments?",
+      "answer": "If you can’t afford your mortgage, the first step is to contact your mortgage servicer right away. Call the number on your monthly statement, coupon book, or the servicer’s website; if you don’t know the servicer’s name, a HUD‑approved housing counseling agency can help you locate it [2]. When you call, be ready to explain why you can’t pay, whether the problem is temporary or permanent, and give details about your income, expenses and any assets such as cash in the bank [2].  \n\nIn addition, reach out to a HUD‑approved housing counseling agency for free, expert assistance on avoiding foreclosure. You can find a counselor at consumerfinance.gov/find-a‑housing‑counselor or by calling HUD’s interactive voice system at (800) 569‑4287 [1] [3]. These steps open up options such as forbearance, repayment plans, or loan modifications that the servicer may offer.",
+      "cited_sources": [
+        1,
+        2,
+        3
+      ],
+      "evidence_retrieved": false,
+      "said_not_found": false
+    },
+    {
+      "question": "Where can I get free help to avoid foreclosure?",
+      "answer": "You can obtain free assistance from a HUD‑approved housing counseling agency, which offers expert help at no cost to figure out the best options for avoiding foreclosure. Your mortgage servicer must also provide assistance at no charge, but the HUD‑approved agency is a dedicated source of free counseling. [1][4]",
+      "cited_sources": [
+        1,
+        4
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "When should my old servicer tell me the loan servicing is being transferred?",
+      "answer": "Your current (old) servicer must notify you **at least 15 days before** the date their servicing rights are transferred to the new servicer [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What is an escrow account?",
+      "answer": "An escrow (or “impound”) account is a separate account that your mortgage lender sets up to collect a portion of your monthly mortgage payment and hold it to pay property‑related expenses on your behalf—most commonly homeowner’s insurance and property taxes. By depositing these funds each month, you avoid having to come up with large lump‑sum bills once or twice a year. The account may also include other expenses the lender specifies, but items like HOA fees are often excluded [1] [3]",
+      "cited_sources": [
+        1,
+        3
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "Why would my monthly mortgage payment increase?",
+      "answer": "Your monthly mortgage payment can rise for several reasons. If you’re paying down principal, the amount you owe (and thus the payment) can go up [2]. Changes to private mortgage insurance—either an increase or the loss of a cancellation—also affect the payment [2]. New or higher fees charged by your servicer will be added to the bill [2]. For adjustable‑rate mortgages, the interest rate can reset upward, which raises the payment [3][4]. Even with a fixed‑rate loan, any added costs or insurance changes can increase the total due. Check your mortgage statement for the specific itemized charges and contact your servicer if anything is unclear. [1][2]",
+      "cited_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What should I do if my servicer made a mistake calculating my payment?",
+      "answer": "If you think your servicer mis‑calculated your mortgage payment, first call the servicer. Explain the problem, ask for a corrected statement, and record the reference number, the representative’s name and the date of the call [2]. If the issue isn’t fixed over the phone, send a written “notice of error” to the servicer’s error‑handling address (the address listed on your statement or the servicer’s website, which may differ from where you send payments) explaining why you believe the calculation is wrong [1] [2]. Keep a copy of the letter and any supporting documents for your records. This documented approach gives the servicer a clear request to correct the mistake.",
+      "cited_sources": [
+        1,
+        2
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What is a balloon payment?",
+      "answer": "A balloon payment is a large, one‑time lump‑sum payment that is due at the end of a mortgage’s repayment period. It is usually much larger than the regular monthly payments—often tens of thousands of dollars—and can be as large as the entire remaining balance on the loan [1] [2].",
+      "cited_sources": [
+        1,
+        2
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "How does an adjustable-rate mortgage work?",
+      "answer": "An adjustable‑rate mortgage (ARM) is a home loan whose interest rate is not fixed for the life of the loan; instead, the rate “adjusts” at scheduled intervals after an initial period. Because the rate can change, the borrower’s monthly principal‑and‑interest payment can rise or fall over time. ARMs usually start with a lower rate (and lower payment) than a comparable fixed‑rate loan, but the rate may increase quickly once adjustments begin [1]. The Loan Estimate you receive must identify whether the loan is adjustable‑rate and includes a projected‑payments table that shows how the rate and payment could change after closing [2]. If the rate adjusts, the payment will change accordingly, which is why some homeowners mistakenly think they have a fixed‑rate loan when their loan actually contains an ARM feature [3].",
+      "cited_sources": [
+        1,
+        2,
+        3
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What does it mean if my interest rate is locked or floating?",
+      "answer": "A “locked” rate means the lender has set your mortgage interest rate for a specific period—typically 30, 45 or 60 days (and sometimes longer). During the lock you are guaranteed that rate, and it cannot change unless the lender meets limited exceptions. A “floating” rate, by contrast, is not fixed; it can rise or fall as market rates move until you decide to lock it. Because a floating rate isn’t a guarantee, your final rate (and monthly payment) could be higher or lower than the one shown on your Loan Estimate until you lock it. [1][2]",
+      "cited_sources": [
+        1,
+        2
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What are discount points?",
+      "answer": "Discount points are an upfront fee you pay the lender—usually expressed as a percentage of the loan amount (one point = 1 % of the loan)—in order to lower the mortgage’s interest rate. They are paid at closing and are separate from other loan‑origination costs; the more points you pay, the lower the rate you receive, while you can also choose a zero‑point loan or receive lender credits instead [1][2][3][4].",
+      "cited_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence_retrieved": false,
+      "said_not_found": false
+    },
+    {
+      "question": "How do I usually pay the cash to close?",
+      "answer": "You’ll generally bring the cash‑to‑close amount to the settlement in the form of a cashier’s check or a wire transfer. The lender will also require documentation showing where those funds came from, so be prepared to provide the necessary paperwork at closing [2].",
+      "cited_sources": [
+        2
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What minimum credit score do lenders usually want?",
+      "answer": "Lenders typically look for a credit score of at least 620 for many mortgage loans, unless the borrower can make a large down payment [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "How often can I get a free credit report?",
+      "answer": "You can obtain a free credit report once a year from each of the three nationwide credit‑reporting companies (Equifax, Experian, and TransUnion). In addition, through the end of 2026 you may receive up to six free credit reports per 12‑month period from Equifax alone [2].",
+      "cited_sources": [
+        2
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "How much down payment does an FHA loan need?",
+      "answer": "An FHA loan requires a down payment of 3.5 percent of the home’s purchase price [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "Is there a zero down payment loan for veterans?",
+      "answer": "Yes. The VA loan program provides a zero‑down‑payment option for qualifying veterans [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "Can the seller make me use a specific title insurance company?",
+      "answer": "No. The seller cannot require you to purchase title insurance from a particular company; you may choose any title insurer, provided your lender agrees to work with your choice [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What do I need to do during the closing phase?",
+      "answer": "During the closing phase you should:\n\n* Submit any remaining documents your lender needs for loan underwriting [2].  \n* Choose and work with the closing service providers (settlement/escrow agent, attorney, etc.) [2].  \n* Arrange a home inspection and purchase homeowner’s and title insurance [2].  \n* Review the Closing Disclosure and all other closing forms, using the checklist and guides to be sure the loan details are correct [1].  \n* Sign every required closing document—this final step makes you responsible for the mortgage [1][2].  \n* Bring the “Cash to Close” amount (usually a cashier’s check or wire) and confirm with your closing agent how to make the payment [4].\n\nThese actions complete the closing process and finalize ownership of the home.",
+      "cited_sources": [
+        1,
+        2,
+        4
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "Who conducts the closing?",
+      "answer": "The closing is carried out by a **closing agent**—the professional who gathers all legal documents, finalizes the loan, and handles the money for the purchase. In most of the country this person is called a **settlement agent**, while in many western states they are known as an **escrow agent** [2] [3].",
+      "cited_sources": [
+        2,
+        3
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What happens if my payment is more than 15 days late?",
+      "answer": "If your payment is more than 15 days late, your lender must assess a late‑fee equal to 5 percent of the monthly principal‑and‑interest amount you owe [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "Who can evaluate me for a loan modification?",
+      "answer": "Only your mortgage servicer can evaluate you for a loan modification [3].",
+      "cited_sources": [
+        3
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What is in my monthly mortgage statement?",
+      "answer": "Your monthly mortgage statement includes several key pieces of information that help you track and manage your loan, such as:\n\n- The mortgage servicer’s customer‑service contact information  \n- The total amount due for that month  \n- The payment due date  \n- Your loan’s interest rate  \n- Any fees and charges applied to the account  \n- Details about past‑due payments, late‑fee assessments, and the amount needed to bring the account current if it’s been delinquent for more than 45 days  \n\nThese items appear on each statement, along with other relevant loan information [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What is a prepayment penalty?",
+      "answer": "A prepayment penalty is a fee that a lender may charge you if you pay off your mortgage early—whether by refinancing, selling the home, or making extra payments before the loan term ends. It means you have to pay extra money for paying off the loan ahead of schedule [1] [3]",
+      "cited_sources": [
+        1,
+        3
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What does a fixed-rate mortgage mean for my payments?",
+      "answer": "A fixed‑rate mortgage keeps your principal‑and‑interest payment the same for the entire life of the loan, so your monthly payment stays predictable and does not change as interest rates move [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "How are scammers targeting home buyers before closing?",
+      "answer": "Scammers are reaching out to prospective buyers in the days leading up to the closing of their new home. They target homebuyers right before the final paperwork is signed, attempting to steal their life‑savings by posing as legitimate parties in the transaction [1] [2].",
+      "cited_sources": [
+        1,
+        2
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "Where can I compare current average mortgage rates?",
+      "answer": "You can compare current average mortgage rates on the Freddie Mac website, which publishes the average rates for 30‑year and 15‑year mortgages. [1][3]",
+      "cited_sources": [
+        1,
+        3
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "Are FHA and VA loans covered by the same PMI cancellation rules?",
+      "answer": "No. FHA and VA mortgages follow different mortgage‑insurance requirements than the standard PMI rules for conventional loans. The consumer‑finance guidance notes that “mortgages through the Federal Housing Administration (FHA) or Department of Veterans Affairs (VA) have different requirements” and advises borrowers to contact their servicer for details specific to those loans [1].",
+      "cited_sources": [
+        1
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    },
+    {
+      "question": "What does the Loan Estimate tell me?",
+      "answer": "A Loan Estimate is a standardized form that shows the key facts about a mortgage you have requested. It lists the loan’s term, purpose, product and type, and breaks down the costs you’ll pay to obtain the loan—including the total loan costs (Section D) and the upfront charges in Sections A and B such as appraisal, title and origination fees [3]. It also provides an Estimated Total Monthly Payment, noting that taxes, insurance and, if your down‑payment is under 20 %, mortgage insurance will increase that amount [4]. The estimate lets you verify that the information matches what you discussed with the lender and compare offers from multiple lenders [1] [2].",
+      "cited_sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence_retrieved": true,
+      "said_not_found": false
+    }
+  ]
+}
