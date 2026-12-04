@@ -6,7 +6,7 @@ on:
     branches: [corpus-refresh]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -18,7 +18,10 @@ jobs:
           python-version: "3.12"
       - run: pip install requests==2.34.2 trafilatura==2.4.0 pypdf==7.2.0
       - run: python scripts/build_corpus.py || true
-      - uses: actions/upload-artifact@v4
-        with:
-          name: corpus
-          path: data/corpus/
+      - name: Commit the refreshed corpus
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/corpus
+          git diff --cached --quiet || git commit -m "Refresh sample corpus"
+          git push
