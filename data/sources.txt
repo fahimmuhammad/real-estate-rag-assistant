@@ -1,0 +1,22 @@
+# Sample corpus: U.S. Consumer Financial Protection Bureau (CFPB) home-buying and mortgage guides.
+# Works of the U.S. federal government are in the public domain in the United States.
+https://www.consumerfinance.gov/owning-a-home/
+https://www.consumerfinance.gov/owning-a-home/prepare/
+https://www.consumerfinance.gov/owning-a-home/explore/
+https://www.consumerfinance.gov/owning-a-home/explore-rates/
+https://www.consumerfinance.gov/owning-a-home/compare/
+https://www.consumerfinance.gov/owning-a-home/loan-estimate/
+https://www.consumerfinance.gov/owning-a-home/close/
+https://www.consumerfinance.gov/owning-a-home/closing-disclosure/
+https://www.consumerfinance.gov/owning-a-home/beware-mortgage-closing-scams/
+https://www.consumerfinance.gov/consumer-tools/mortgages/ready-to-buy-a-home/
+https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/
+https://www.consumerfinance.gov/ask-cfpb/why-did-my-monthly-mortgage-payment-go-up-or-change-en-213/
+https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/
+https://www.consumerfinance.gov/ask-cfpb/how-does-foreclosure-work-en-287/
+https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-im-having-problems-with-my-escrow-or-impound-account-en-2082/
+https://www.consumerfinance.gov/ask-cfpb/how-do-i-manage-my-monthly-mortgage-payment-en-195/
+https://www.consumerfinance.gov/ask-cfpb/what-happens-if-the-company-that-i-send-my-mortgage-payments-to-changes-en-215/
+https://www.consumerfinance.gov/ask-cfpb/does-my-mortgage-servicer-have-to-help-me-avoid-foreclosure-en-1803/
+https://files.consumerfinance.gov/f/documents/cfpb_your-home-loan-toolkit.pdf
+https://files.consumerfinance.gov/f/documents/cfpb_buying-a-house_closing-forms_guide.pdf
