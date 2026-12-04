@@ -2,8 +2,6 @@ name: Refresh sample corpus
 
 on:
   workflow_dispatch:
-  push:
-    branches: [corpus-refresh]
 
 permissions:
   contents: write
@@ -16,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests==2.34.2 trafilatura==2.4.0 pypdf==7.2.0
+      - run: pip install -r requirements.txt
       - run: python scripts/build_corpus.py || true
       - name: Commit the refreshed corpus
         run: |

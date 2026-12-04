@@ -1,0 +1,6 @@
+{
+ "chunk_size": 800,
+ "overlap": 133,
+ "mode": "hybrid",
+ "k": 4
+}

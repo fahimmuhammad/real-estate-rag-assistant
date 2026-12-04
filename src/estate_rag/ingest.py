@@ -31,7 +31,9 @@ class Chunk:
 
 
 def clean_text(text: str) -> str:
-    text = text.replace(" ", " ")
+    text = text.replace("\u00a0", " ")
+    text = re.sub("\ufffd+", " ", text)  # undecodable glyphs, e.g. dotted leaders in PDF contents pages
+    text = re.sub(r"\.{4,}", " ", text)
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n\s*\n+", "\n\n", text)
     return text.strip()

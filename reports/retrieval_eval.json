@@ -1,0 +1,99 @@
+{
+  "documents": 20,
+  "k": 4,
+  "tune_questions": 16,
+  "test_questions": 16,
+  "tuning_results": [
+    {
+      "chunk_size": 500,
+      "overlap": 83,
+      "mode": "dense",
+      "chunks": 449,
+      "hit@1": 0.688,
+      "hit@4": 0.938,
+      "mrr": 0.786
+    },
+    {
+      "chunk_size": 500,
+      "overlap": 83,
+      "mode": "dense+mmr",
+      "chunks": 449,
+      "hit@1": 0.688,
+      "hit@4": 0.938,
+      "mrr": 0.812
+    },
+    {
+      "chunk_size": 500,
+      "overlap": 83,
+      "mode": "hybrid",
+      "chunks": 449,
+      "hit@1": 0.688,
+      "hit@4": 0.938,
+      "mrr": 0.802
+    },
+    {
+      "chunk_size": 800,
+      "overlap": 133,
+      "mode": "dense",
+      "chunks": 275,
+      "hit@1": 0.75,
+      "hit@4": 0.875,
+      "mrr": 0.802
+    },
+    {
+      "chunk_size": 800,
+      "overlap": 133,
+      "mode": "dense+mmr",
+      "chunks": 275,
+      "hit@1": 0.75,
+      "hit@4": 0.812,
+      "mrr": 0.781
+    },
+    {
+      "chunk_size": 800,
+      "overlap": 133,
+      "mode": "hybrid",
+      "chunks": 275,
+      "hit@1": 0.75,
+      "hit@4": 0.938,
+      "mrr": 0.823
+    },
+    {
+      "chunk_size": 1200,
+      "overlap": 200,
+      "mode": "dense",
+      "chunks": 186,
+      "hit@1": 0.562,
+      "hit@4": 0.875,
+      "mrr": 0.698
+    },
+    {
+      "chunk_size": 1200,
+      "overlap": 200,
+      "mode": "dense+mmr",
+      "chunks": 186,
+      "hit@1": 0.562,
+      "hit@4": 0.812,
+      "mrr": 0.656
+    },
+    {
+      "chunk_size": 1200,
+      "overlap": 200,
+      "mode": "hybrid",
+      "chunks": 186,
+      "hit@1": 0.562,
+      "hit@4": 0.938,
+      "mrr": 0.708
+    }
+  ],
+  "chosen": {
+    "chunk_size": 800,
+    "overlap": 133,
+    "mode": "hybrid"
+  },
+  "test": {
+    "hit@1": 0.625,
+    "hit@4": 0.938,
+    "mrr": 0.781
+  }
+}
