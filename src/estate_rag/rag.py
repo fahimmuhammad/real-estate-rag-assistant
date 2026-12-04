@@ -25,6 +25,11 @@ class Answer:
     cited: list[int]  # source numbers the model actually cited (1-based)
 
 
+def normalise_citations(text: str) -> str:
+    """Some models (e.g. gpt-oss) cite as 【1】 or 【1†L1-L4】; turn those into [1]."""
+    return re.sub(r"\s*【(\d+)(?:†[^】]*)?】", r" [\1]", text).strip()
+
+
 def build_context(hits: list[Hit]) -> str:
     return "\n\n".join(f"[{i}] {h.title} ({h.source})\n{h.text}" for i, h in enumerate(hits, 1))
 
@@ -39,6 +44,6 @@ def answer(question: str, store: VectorStore, llm: ChatModel, k: int | None = No
     hits = retrieve(question, store, k, min_similarity)
     if not hits:  # nothing relevant: don't ask the model to make something up
         return Answer(question, NOT_FOUND, [], [])
-    text = llm.complete(SYSTEM, f"Sources:\n{build_context(hits)}\n\nQuestion: {question}")
+    text = normalise_citations(llm.complete(SYSTEM, f"Sources:\n{build_context(hits)}\n\nQuestion: {question}"))
     cited = sorted({int(n) for n in re.findall(r"\[(\d+)\]", text) if 1 <= int(n) <= len(hits)})
     return Answer(question, text, hits, cited)

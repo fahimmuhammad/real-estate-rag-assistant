@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import time
 from typing import Protocol
 
 from .config import LLMSettings
@@ -22,10 +23,19 @@ class OpenAICompatibleLLM:
         self.settings = settings
         self.client = OpenAI(base_url=settings.base_url, api_key=settings.api_key or "ollama", timeout=60)
 
-    def complete(self, system: str, user: str, temperature: float = 0.0) -> str:
-        r = self.client.chat.completions.create(
-            model=self.settings.model,
-            temperature=temperature,
-            messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
-        )
-        return (r.choices[0].message.content or "").strip()
+    def complete(self, system: str, user: str, temperature: float = 0.0, retries: int = 4) -> str:
+        from openai import RateLimitError
+
+        for attempt in range(retries + 1):
+            try:
+                r = self.client.chat.completions.create(
+                    model=self.settings.model,
+                    temperature=temperature,
+                    messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+                )
+                return (r.choices[0].message.content or "").strip()
+            except RateLimitError:  # free tiers limit tokens per minute: wait and try again
+                if attempt == retries:
+                    raise
+                time.sleep(min(60, 8 * 2**attempt))
+        return ""

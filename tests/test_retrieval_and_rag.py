@@ -62,3 +62,9 @@ def test_adding_same_document_twice_does_not_duplicate():
     n = store.count()
     store.add_documents([doc])
     assert store.count() == n
+
+
+def test_gpt_oss_style_citations_are_normalised():
+    from estate_rag.rag import normalise_citations
+
+    assert normalise_citations("Three days【1】 and more【2†L1-L4】.") == "Three days [1] and more [2]."

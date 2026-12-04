@@ -41,7 +41,7 @@ def main():
         rows.append({"question": q, "answer": res.text, "cited_sources": res.cited,
                      "evidence_retrieved": evidence, "said_not_found": res.text.strip() == NOT_FOUND})  # fmt: skip
         print(f"{'✓' if res.cited else '·'} {q}\n   {res.text[:200]}\n", flush=True)
-        time.sleep(2)  # stay under free-tier rate limits
+        time.sleep(6)  # stay under free-tier rate limits
     n = len(rows)
     report = {
         "model": llm.settings.model,
