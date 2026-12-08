@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import threading
 from dataclasses import dataclass
 from functools import lru_cache
 
@@ -18,6 +19,24 @@ def embedding_function() -> ONNXMiniLM_L6_V2:
     return ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
 
 
+_CLIENT_LOCK = threading.Lock()
+_CLIENTS: dict[str | None, "chromadb.ClientAPI"] = {}
+
+
+def get_client(path: str | None = None):
+    """One Chroma client per path for the whole process.
+
+    Chroma shares a single in-process system between clients with the same settings and
+    stops it when a client is released. Creating and dropping clients from several
+    Streamlit sessions at once can race (KeyError in _create_system_if_not_exists),
+    so every store reuses one client that stays alive.
+    """
+    with _CLIENT_LOCK:
+        if path not in _CLIENTS:
+            _CLIENTS[path] = chromadb.PersistentClient(path) if path else chromadb.EphemeralClient()
+        return _CLIENTS[path]
+
+
 @dataclass
 class Hit:
     text: str
@@ -28,7 +47,7 @@ class Hit:
 
 class VectorStore:
     def __init__(self, path: str | None = None, collection: str = "real_estate"):
-        client = chromadb.PersistentClient(path) if path else chromadb.EphemeralClient()
+        client = get_client(path)
         self.client = client
         self.name = collection
         self.collection = client.get_or_create_collection(

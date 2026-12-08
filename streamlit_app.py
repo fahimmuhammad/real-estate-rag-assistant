@@ -66,8 +66,14 @@ with st.sidebar:
     st.caption("Chroma · hybrid retrieval · cited LLM answers")
     provider = st.selectbox("LLM provider", list(PROVIDERS))
     cfg = LLMSettings.from_env(provider)
-    key = st.text_input(f"API key ({PROVIDERS[provider]['env']})", value=secret(PROVIDERS[provider]["env"]) or "",
-                        type="password", help="Used only for this session. Groq keys are free at console.groq.com.")  # fmt: skip
+    env_name = PROVIDERS[provider]["env"]
+    app_key = secret(env_name)  # server-side only: never sent to the browser
+    typed_key = st.text_input(
+        f"API key ({env_name})", value="", type="password",
+        placeholder="Using the app's own key" if app_key else "Paste your key",
+        help="Optional. Leave empty to use the app's key. A key you type is used only for this session.",
+    )  # fmt: skip
+    key = typed_key or app_key
     model = st.text_input("Model", value=cfg.model)
     llm = None
     if key or provider.startswith("Ollama"):
